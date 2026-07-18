@@ -1,7 +1,7 @@
 {
   "$schema": "https://ui.shadcn.com/schema/registry.json",
   "name": "ai-chat-kit",
-  "homepage": "https://yourbrand.com",
+  "homepage": "https://ai-chat-kit-two.vercel.app/",
   "items": [
     {
       "name": "ai-chat",
